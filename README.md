@@ -14,3 +14,6 @@ A simple browser-based Snake game built with HTML, CSS, and JavaScript.
 - Smooth snake movement and collision detection
 - Score tracking and increasing speed
 - Responsive layout for smaller screens
+
+---
+*Created using AI*
